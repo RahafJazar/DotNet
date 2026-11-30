@@ -89,7 +89,26 @@ namespace ConsoleAppG02 //folder name
 
 
             #endregion
-           
+
+            #region Array
+            Console.WriteLine("Enter the length of arr");
+            bool b = int.TryParse(Console.ReadLine(), out int arrLength);
+            int[] numbers = new int[arrLength];
+            //for loop to take the arr elements from the user
+            Console.WriteLine($"Enter the  arr elements({arrLength}) ");
+            for (int i = 0; i < arrLength; i++)
+            {
+                b = int.TryParse(Console.ReadLine(), out   numbers[i]);
+            }
+
+            //for loop to print the arr elements 
+            Console.Clear();
+            Console.WriteLine("Numbers arr elements are : ");
+            foreach(var n in  numbers){
+                Console.WriteLine(n);
+            }
+            #endregion
+
         }
     }
 }

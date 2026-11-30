@@ -43,15 +43,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "ConsoleAppG02",
+              "Title": "ConsoleAppG02.csproj",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\ConsoleAppG02\\ConsoleAppG02.csproj",
               "RelativeDocumentMoniker": "ConsoleAppG02\\ConsoleAppG02.csproj",
               "ToolTip": "D:\\DotNet\\ConsoleAppG02_sol\\ConsoleAppG02\\ConsoleAppG02.csproj",
               "RelativeToolTip": "ConsoleAppG02\\ConsoleAppG02.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-11-29T09:30:00.103Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-29T09:30:00.103Z"
             },
             {
               "$type": "Document",
@@ -61,10 +60,9 @@
               "RelativeDocumentMoniker": "ConsoleAppG02\\Class1.cs",
               "ToolTip": "D:\\DotNet\\ConsoleAppG02_sol\\ConsoleAppG02\\Class1.cs",
               "RelativeToolTip": "ConsoleAppG02\\Class1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T08:23:08.527Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-29T08:23:08.527Z"
             },
             {
               "$type": "Document",
@@ -72,9 +70,9 @@
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\ConsoleAppG02\\Program.cs",
               "RelativeDocumentMoniker": "ConsoleAppG02\\Program.cs",
-              "ToolTip": "D:\\DotNet\\ConsoleAppG02_sol\\ConsoleAppG02\\Program.cs*",
-              "RelativeToolTip": "ConsoleAppG02\\Program.cs*",
-              "ViewState": "AgIAAEgAAAAAAAAAAAArwFcAAAAuAAAAAAAAAA==",
+              "ToolTip": "D:\\DotNet\\ConsoleAppG02_sol\\ConsoleAppG02\\Program.cs",
+              "RelativeToolTip": "ConsoleAppG02\\Program.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAAAF0AAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-24T08:19:15.456Z",
               "EditorCaption": ""
