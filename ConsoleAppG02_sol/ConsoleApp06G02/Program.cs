@@ -14,7 +14,47 @@ namespace ConsoleApp06G02
             gender = Enum.IsDefined<Gender>((Gender)number)?(Gender)number:0;
 
             Console.WriteLine(gender);
+            Console.WriteLine("Please Enter student data");
+            Student st1 = new Student();
+
+            bool isvalid;
+            bool isEmpty;
+            bool isNotString;
+            string name;
+            do
+            {
+                Console.WriteLine("Name : ");
+                name = Console.ReadLine() !;
+                isEmpty = string.IsNullOrEmpty(name) ;
+                isNotString = name.Any(char.IsLetter);
+            }
+            while (isEmpty || !isNotString);
+            st1.Name = name;
+   
+            int age;
+            do
+            {
+                Console.WriteLine("Age : ");
+                isvalid = int.TryParse(Console.ReadLine(), out age);
+            }
+            while (!isvalid);
+            st1.Age = age;
+            Gender gender_text;
+            do
+            {
+                Console.WriteLine("Gender (male/female):  ");
+                isvalid = Enum.TryParse<Gender>(Console.ReadLine(),true, out  gender_text);
+            }
+            while (!isvalid);
+            st1.Egender = gender_text;
+
+            Console.Clear();
+            Console.WriteLine("The data is  ");
+            Console.WriteLine($"Name : {st1.Name} \n Age : {st1.Age} \n Gender : {st1.Egender} ");
+
+
             #endregion
+
 
         }
     }
