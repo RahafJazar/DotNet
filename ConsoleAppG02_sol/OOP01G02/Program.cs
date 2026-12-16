@@ -1,4 +1,5 @@
-﻿using System.Xml.Linq;
+﻿using OOP01G02.Overriding_Overloading;
+using System.Xml.Linq;
 
 namespace OOP01G02
 {
@@ -63,19 +64,31 @@ namespace OOP01G02
 
 
             #region Classes
-            Student st;
-            //allocate 4 bytes for an object reference in the stack /
-            //this variable can carry a reference of  object type "Student" 
+            /* Student st;
+             //allocate 4 bytes for an object reference in the stack /
+             //this variable can carry a reference of  object type "Student" 
 
-            st = new Student(3443434);
-            Console.WriteLine(st.Greet());
-            st = new Student(64543,"Sally");
-            Console.WriteLine(st.Name);
-            //1-allocate the required bytes in the heap 
-            //2-initialize these bytes with their defaults 
-            //3-call user defined constructor if exist 
-            //4-set the reference in the variable in the stack 
+             st = new Student(3443434);
+             Console.WriteLine(st.Greet());
+             st = new Student(64543,"Sally");
+             Console.WriteLine(st.Name);
+             //1-allocate the required bytes in the heap 
+             //2-initialize these bytes with their defaults 
+             //3-call user defined constructor if exist 
+             //4-set the reference in the variable in the stack */
+
             #endregion
+           
+
+            #region  Polymorhism
+            //Overloading
+            Calculator calc = new Calculator();
+            calc.Add(0.00,  0.00);
+            calc.show(3);
+            calc.show(5.00f);
+            calc.show('A');
+            #endregion
+
             Console.ReadLine();
 
         }
