@@ -1,4 +1,5 @@
 ﻿using OOP01G02.Overriding_Overloading;
+using OOP01G02.Overriding_Overloading.Employee;
 using System.Xml.Linq;
 
 namespace OOP01G02
@@ -78,19 +79,38 @@ namespace OOP01G02
              //4-set the reference in the variable in the stack */
 
             #endregion
-           
+
 
             #region  Polymorhism
-            //Overloading
-            Calculator calc = new Calculator();
-            calc.Add(0.00,  0.00);
-            calc.show(3);
-            calc.show(5.00f);
-            calc.show('A');
+            /* //Overloading
+             Calculator calc = new Calculator();
+             calc.Add(0.00,  0.00);
+             calc.show(3);
+             calc.show(5.00f);
+             calc.show('A');*/
+
+            //Method Hiding
+            Employee fullEmp = new FullTimeEmployee(5, "Ziad", 1000.30m, 400);
+            Console.WriteLine(fullEmp.GetInfo());
+            //overriding
+            Employee emp = new FullTimeEmployee(45, "Layla", 543, 54);
+            Play(emp);
+            emp = new TaskBasedEmplyee([10, 29, 14], 5, "Dalia", 300);
+            Play(emp);
+
+            Employee pt = new TaskBasedEmplyee([4, 3, 4],45, "Farah", 50);
+            pt.sendMsg();
+            pt.show("hello");
             #endregion
 
             Console.ReadLine();
 
+        }
+
+
+        public static void Play(Employee em)
+        {
+            Console.WriteLine(em.GetInfo());
         }
     }
 }

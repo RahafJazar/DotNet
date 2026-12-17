@@ -7,12 +7,32 @@
       "RelativeMoniker": "D:0:0:{C5033830-453C-40C4-AC79-8CB08BB5DBD8}|OOP01G02\\OOP01G02.csproj|solutionrelative:oop01g02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{C5033830-453C-40C4-AC79-8CB08BB5DBD8}|OOP01G02\\OOP01G02.csproj|d:\\dotnet\\consoleappg02_sol\\oop01g02\\overriding\u0026overloading\\employee\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5033830-453C-40C4-AC79-8CB08BB5DBD8}|OOP01G02\\OOP01G02.csproj|solutionrelative:oop01g02\\overriding\u0026overloading\\employee\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5033830-453C-40C4-AC79-8CB08BB5DBD8}|OOP01G02\\OOP01G02.csproj|d:\\dotnet\\consoleappg02_sol\\oop01g02\\overriding\u0026overloading\\employee\\parttimeemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5033830-453C-40C4-AC79-8CB08BB5DBD8}|OOP01G02\\OOP01G02.csproj|solutionrelative:oop01g02\\overriding\u0026overloading\\employee\\parttimeemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5033830-453C-40C4-AC79-8CB08BB5DBD8}|OOP01G02\\OOP01G02.csproj|d:\\dotnet\\consoleappg02_sol\\oop01g02\\overriding\u0026overloading\\employee\\taskbasedemplyee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5033830-453C-40C4-AC79-8CB08BB5DBD8}|OOP01G02\\OOP01G02.csproj|solutionrelative:oop01g02\\overriding\u0026overloading\\employee\\taskbasedemplyee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C5033830-453C-40C4-AC79-8CB08BB5DBD8}|OOP01G02\\OOP01G02.csproj|d:\\dotnet\\consoleappg02_sol\\oop01g02\\overriding\u0026overloading\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C5033830-453C-40C4-AC79-8CB08BB5DBD8}|OOP01G02\\OOP01G02.csproj|solutionrelative:oop01g02\\overriding\u0026overloading\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{C5033830-453C-40C4-AC79-8CB08BB5DBD8}|OOP01G02\\OOP01G02.csproj|d:\\dotnet\\consoleappg02_sol\\oop01g02\\overriding\u0026overloading\\employee\\fulltimeemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5033830-453C-40C4-AC79-8CB08BB5DBD8}|OOP01G02\\OOP01G02.csproj|solutionrelative:oop01g02\\overriding\u0026overloading\\employee\\fulltimeemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C5033830-453C-40C4-AC79-8CB08BB5DBD8}|OOP01G02\\OOP01G02.csproj|d:\\dotnet\\consoleappg02_sol\\oop01g02\\phonebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C5033830-453C-40C4-AC79-8CB08BB5DBD8}|OOP01G02\\OOP01G02.csproj|solutionrelative:oop01g02\\phonebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5033830-453C-40C4-AC79-8CB08BB5DBD8}|OOP01G02\\OOP01G02.csproj|d:\\dotnet\\consoleappg02_sol\\oop01g02\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5033830-453C-40C4-AC79-8CB08BB5DBD8}|OOP01G02\\OOP01G02.csproj|solutionrelative:oop01g02\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C5033830-453C-40C4-AC79-8CB08BB5DBD8}|OOP01G02\\OOP01G02.csproj|d:\\dotnet\\consoleappg02_sol\\oop01g02\\child2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -35,10 +55,6 @@
       "RelativeMoniker": "D:0:0:{C5033830-453C-40C4-AC79-8CB08BB5DBD8}|OOP01G02\\OOP01G02.csproj|solutionrelative:oop01g02\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C5033830-453C-40C4-AC79-8CB08BB5DBD8}|OOP01G02\\OOP01G02.csproj|d:\\dotnet\\consoleappg02_sol\\oop01g02\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C5033830-453C-40C4-AC79-8CB08BB5DBD8}|OOP01G02\\OOP01G02.csproj|solutionrelative:oop01g02\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{86A73CAC-8EE5-43B3-9903-A4A842890128}|ClassLibrary1\\ClassLibrary1.csproj|d:\\dotnet\\consoleappg02_sol\\classlibrary1\\child.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{86A73CAC-8EE5-43B3-9903-A4A842890128}|ClassLibrary1\\ClassLibrary1.csproj|solutionrelative:classlibrary1\\child.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -54,7 +70,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 11,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Bookmark",
@@ -79,6 +95,76 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Overriding\u0026Overloading\\Employee\\Employee.cs",
+              "RelativeDocumentMoniker": "OOP01G02\\Overriding\u0026Overloading\\Employee\\Employee.cs",
+              "ToolTip": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Overriding\u0026Overloading\\Employee\\Employee.cs",
+              "RelativeToolTip": "OOP01G02\\Overriding\u0026Overloading\\Employee\\Employee.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA5wCMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T13:56:32.841Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TaskBasedEmplyee.cs",
+              "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Overriding\u0026Overloading\\Employee\\TaskBasedEmplyee.cs",
+              "RelativeDocumentMoniker": "OOP01G02\\Overriding\u0026Overloading\\Employee\\TaskBasedEmplyee.cs",
+              "ToolTip": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Overriding\u0026Overloading\\Employee\\TaskBasedEmplyee.cs",
+              "RelativeToolTip": "OOP01G02\\Overriding\u0026Overloading\\Employee\\TaskBasedEmplyee.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T11:50:29.592Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PartTimeEmployee.cs",
+              "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Overriding\u0026Overloading\\Employee\\PartTimeEmployee.cs",
+              "RelativeDocumentMoniker": "OOP01G02\\Overriding\u0026Overloading\\Employee\\PartTimeEmployee.cs",
+              "ToolTip": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Overriding\u0026Overloading\\Employee\\PartTimeEmployee.cs",
+              "RelativeToolTip": "OOP01G02\\Overriding\u0026Overloading\\Employee\\PartTimeEmployee.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA2wBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:23:28.693Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FullTimeEmployee.cs",
+              "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Overriding\u0026Overloading\\Employee\\FullTimeEmployee.cs",
+              "RelativeDocumentMoniker": "OOP01G02\\Overriding\u0026Overloading\\Employee\\FullTimeEmployee.cs",
+              "ToolTip": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Overriding\u0026Overloading\\Employee\\FullTimeEmployee.cs",
+              "RelativeToolTip": "OOP01G02\\Overriding\u0026Overloading\\Employee\\FullTimeEmployee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:23:28.26Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Program.cs",
+              "RelativeDocumentMoniker": "OOP01G02\\Program.cs",
+              "ToolTip": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Program.cs",
+              "RelativeToolTip": "OOP01G02\\Program.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAgwGYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T14:06:20.467Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Calculator.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Overriding\u0026Overloading\\Calculator.cs",
               "RelativeDocumentMoniker": "OOP01G02\\Overriding\u0026Overloading\\Calculator.cs",
@@ -92,20 +178,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\ConsoleApp06G02\\Program.cs",
-              "RelativeDocumentMoniker": "ConsoleApp06G02\\Program.cs",
-              "ToolTip": "D:\\DotNet\\ConsoleAppG02_sol\\ConsoleApp06G02\\Program.cs",
-              "RelativeToolTip": "ConsoleApp06G02\\Program.cs",
-              "ViewState": "AgIAAC4AAAAAAAAAAAAgwDkAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T07:24:57.689Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 12,
               "Title": "Person.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Person.cs",
               "RelativeDocumentMoniker": "OOP01G02\\Person.cs",
@@ -118,33 +191,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Student.cs",
-              "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Student.cs",
-              "RelativeDocumentMoniker": "OOP01G02\\Student.cs",
-              "ToolTip": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Student.cs",
-              "RelativeToolTip": "OOP01G02\\Student.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T08:32:44.293Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Employeee.cs",
-              "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Employeee.cs",
-              "RelativeDocumentMoniker": "OOP01G02\\Employeee.cs",
-              "ToolTip": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Employeee.cs",
-              "RelativeToolTip": "OOP01G02\\Employeee.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAqwBUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T10:29:59.316Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "PhoneBook.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\PhoneBook.cs",
               "RelativeDocumentMoniker": "OOP01G02\\PhoneBook.cs",
@@ -158,21 +205,47 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 11,
               "Title": "Program.cs",
-              "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Program.cs",
-              "RelativeDocumentMoniker": "OOP01G02\\Program.cs",
-              "ToolTip": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Program.cs",
-              "RelativeToolTip": "OOP01G02\\Program.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAxwFgAAAAVAAAAAAAAAA==",
+              "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\ConsoleApp06G02\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp06G02\\Program.cs",
+              "ToolTip": "D:\\DotNet\\ConsoleAppG02_sol\\ConsoleApp06G02\\Program.cs",
+              "RelativeToolTip": "ConsoleApp06G02\\Program.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwDkAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T14:06:20.467Z",
+              "WhenOpened": "2026-12-14T07:24:57.689Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Student.cs",
+              "RelativeDocumentMoniker": "OOP01G02\\Student.cs",
+              "ToolTip": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Student.cs",
+              "RelativeToolTip": "OOP01G02\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T08:32:44.293Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 9,
+              "Title": "Employeee.cs",
+              "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Employeee.cs",
+              "RelativeDocumentMoniker": "OOP01G02\\Employeee.cs",
+              "ToolTip": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Employeee.cs",
+              "RelativeToolTip": "OOP01G02\\Employeee.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T10:29:59.316Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "Coin.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Coin.cs",
               "RelativeDocumentMoniker": "OOP01G02\\Coin.cs",
@@ -185,7 +258,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
               "Title": "Child2.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Child2.cs",
               "RelativeDocumentMoniker": "OOP01G02\\Child2.cs",
@@ -198,7 +271,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 14,
               "Title": "Parent.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\ClassLibrary1\\Parent.cs",
               "RelativeDocumentMoniker": "ClassLibrary1\\Parent.cs",
@@ -211,7 +284,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 13,
               "Title": "Child.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\ClassLibrary1\\Child.cs",
               "RelativeDocumentMoniker": "ClassLibrary1\\Child.cs",
