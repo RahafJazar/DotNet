@@ -1,4 +1,5 @@
-﻿using OOP01G02.Overriding_Overloading;
+﻿using OOP01G02.DiscountSystem;
+using OOP01G02.Overriding_Overloading;
 using OOP01G02.Overriding_Overloading.Employee;
 using System.Xml.Linq;
 
@@ -111,6 +112,12 @@ namespace OOP01G02
         public static void Play(Employee em)
         {
             Console.WriteLine(em.GetInfo());
+        }
+
+        //الجوكر 
+        public static decimal Checkout(BaseCard card, decimal price)
+        {
+            return card.ApplyDiscount(price);
         }
     }
 }
