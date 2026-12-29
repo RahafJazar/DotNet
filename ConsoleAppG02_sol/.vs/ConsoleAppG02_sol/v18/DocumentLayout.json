@@ -3,16 +3,20 @@
   "WorkspaceRootPath": "D:\\DotNet\\ConsoleAppG02_sol\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{F759D2F3-9267-48C4-9E03-D367C016F188}|OOP03\\OOP03.csproj|d:\\dotnet\\consoleappg02_sol\\oop03\\personhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F759D2F3-9267-48C4-9E03-D367C016F188}|OOP03\\OOP03.csproj|solutionrelative:oop03\\personhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{F759D2F3-9267-48C4-9E03-D367C016F188}|OOP03\\OOP03.csproj|d:\\dotnet\\consoleappg02_sol\\oop03\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F759D2F3-9267-48C4-9E03-D367C016F188}|OOP03\\OOP03.csproj|solutionrelative:oop03\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F759D2F3-9267-48C4-9E03-D367C016F188}|OOP03\\OOP03.csproj|d:\\dotnet\\consoleappg02_sol\\oop03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F759D2F3-9267-48C4-9E03-D367C016F188}|OOP03\\OOP03.csproj|solutionrelative:oop03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{F759D2F3-9267-48C4-9E03-D367C016F188}|OOP03\\OOP03.csproj|d:\\dotnet\\consoleappg02_sol\\oop03\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F759D2F3-9267-48C4-9E03-D367C016F188}|OOP03\\OOP03.csproj|solutionrelative:oop03\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F759D2F3-9267-48C4-9E03-D367C016F188}|OOP03\\OOP03.csproj|d:\\dotnet\\consoleappg02_sol\\oop03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F759D2F3-9267-48C4-9E03-D367C016F188}|OOP03\\OOP03.csproj|solutionrelative:oop03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{405BE1E5-7528-4270-A2B2-E695F3DCAE21}|oop2\\oop2.csproj|d:\\dotnet\\consoleappg02_sol\\oop2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -146,7 +150,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -170,6 +174,20 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PersonHelper.cs",
+              "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP03\\PersonHelper.cs",
+              "RelativeDocumentMoniker": "OOP03\\PersonHelper.cs",
+              "ToolTip": "D:\\DotNet\\ConsoleAppG02_sol\\OOP03\\PersonHelper.cs",
+              "RelativeToolTip": "OOP03\\PersonHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T13:46:34.283Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Address.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP03\\Address.cs",
@@ -184,13 +202,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Person.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP03\\Person.cs",
               "RelativeDocumentMoniker": "OOP03\\Person.cs",
               "ToolTip": "D:\\DotNet\\ConsoleAppG02_sol\\OOP03\\Person.cs",
               "RelativeToolTip": "OOP03\\Person.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBwAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA5wBgAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-28T08:10:54.022Z",
               "EditorCaption": "",
@@ -198,7 +216,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP03\\Program.cs",
               "RelativeDocumentMoniker": "OOP03\\Program.cs",
@@ -212,7 +230,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "ConsoleAppG02",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\ConsoleAppG02\\ConsoleAppG02.csproj",
               "RelativeDocumentMoniker": "ConsoleAppG02\\ConsoleAppG02.csproj",
@@ -221,12 +239,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-12-28T07:16:20.89Z",
-              "EditorCaption": "",
               "OwnerCaption": "ConsoleAppG02"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "Phone.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\oop2\\TechCompany\\Phone.cs",
               "RelativeDocumentMoniker": "oop2\\TechCompany\\Phone.cs",
@@ -239,7 +256,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "Laptop.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\oop2\\TechCompany\\Laptop.cs",
               "RelativeDocumentMoniker": "oop2\\TechCompany\\Laptop.cs",
@@ -248,12 +265,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-21T08:38:57.842Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "ICamerable.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\oop2\\TechCompany\\Interfaces\\ICamerable.cs",
               "RelativeDocumentMoniker": "oop2\\TechCompany\\Interfaces\\ICamerable.cs",
@@ -266,7 +282,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "IChtable.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\oop2\\TechCompany\\Interfaces\\IChtable.cs",
               "RelativeDocumentMoniker": "oop2\\TechCompany\\Interfaces\\IChtable.cs",
@@ -279,7 +295,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "Device.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\oop2\\TechCompany\\Device.cs",
               "RelativeDocumentMoniker": "oop2\\TechCompany\\Device.cs",
@@ -292,7 +308,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\oop2\\Program.cs",
               "RelativeDocumentMoniker": "oop2\\Program.cs",
@@ -301,12 +317,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-21T06:44:08.129Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "SmartPhone.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\oop2\\TechCompany\\SmartPhone.cs",
               "RelativeDocumentMoniker": "oop2\\TechCompany\\SmartPhone.cs",
@@ -319,7 +334,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "BasicPhone.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\oop2\\TechCompany\\BasicPhone.cs",
               "RelativeDocumentMoniker": "oop2\\TechCompany\\BasicPhone.cs",
@@ -332,7 +347,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "IEatable.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\oop2\\IEatable.cs",
               "RelativeDocumentMoniker": "oop2\\IEatable.cs",
@@ -345,7 +360,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "Money.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\oop2\\Money.cs",
               "RelativeDocumentMoniker": "oop2\\Money.cs",
@@ -358,7 +373,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "oop2",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\oop2\\oop2.csproj",
               "RelativeDocumentMoniker": "oop2\\oop2.csproj",
@@ -371,7 +386,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "StudentCard.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\DiscountSystem\\StudentCard.cs",
               "RelativeDocumentMoniker": "OOP01G02\\DiscountSystem\\StudentCard.cs",
@@ -384,7 +399,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "GoldCard.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\DiscountSystem\\GoldCard.cs",
               "RelativeDocumentMoniker": "OOP01G02\\DiscountSystem\\GoldCard.cs",
@@ -397,7 +412,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "BaseCard.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\DiscountSystem\\BaseCard.cs",
               "RelativeDocumentMoniker": "OOP01G02\\DiscountSystem\\BaseCard.cs",
@@ -410,7 +425,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "BankAccount.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\BankAccount.cs",
               "RelativeDocumentMoniker": "OOP01G02\\BankAccount.cs",
@@ -423,7 +438,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 23,
               "Title": "TaskBasedEmplyee.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Overriding\u0026Overloading\\Employee\\TaskBasedEmplyee.cs",
               "RelativeDocumentMoniker": "OOP01G02\\Overriding\u0026Overloading\\Employee\\TaskBasedEmplyee.cs",
@@ -436,7 +451,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Program.cs",
               "RelativeDocumentMoniker": "OOP01G02\\Program.cs",
@@ -449,7 +464,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "Employee.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Overriding\u0026Overloading\\Employee\\Employee.cs",
               "RelativeDocumentMoniker": "OOP01G02\\Overriding\u0026Overloading\\Employee\\Employee.cs",
@@ -462,7 +477,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "PartTimeEmployee.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Overriding\u0026Overloading\\Employee\\PartTimeEmployee.cs",
               "RelativeDocumentMoniker": "OOP01G02\\Overriding\u0026Overloading\\Employee\\PartTimeEmployee.cs",
@@ -475,7 +490,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 25,
               "Title": "FullTimeEmployee.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Overriding\u0026Overloading\\Employee\\FullTimeEmployee.cs",
               "RelativeDocumentMoniker": "OOP01G02\\Overriding\u0026Overloading\\Employee\\FullTimeEmployee.cs",
@@ -488,7 +503,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 24,
               "Title": "Calculator.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Overriding\u0026Overloading\\Calculator.cs",
               "RelativeDocumentMoniker": "OOP01G02\\Overriding\u0026Overloading\\Calculator.cs",
@@ -501,7 +516,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 32,
               "Title": "Person.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Person.cs",
               "RelativeDocumentMoniker": "OOP01G02\\Person.cs",
@@ -514,7 +529,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 26,
               "Title": "PhoneBook.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\PhoneBook.cs",
               "RelativeDocumentMoniker": "OOP01G02\\PhoneBook.cs",
@@ -523,12 +538,11 @@
               "ViewState": "AgIAACcAAAAAAAAAAAAqwC4AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T09:28:39.218Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 31,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\ConsoleApp06G02\\Program.cs",
               "RelativeDocumentMoniker": "ConsoleApp06G02\\Program.cs",
@@ -541,7 +555,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 27,
               "Title": "Student.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Student.cs",
               "RelativeDocumentMoniker": "OOP01G02\\Student.cs",
@@ -554,7 +568,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 29,
               "Title": "Employeee.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Employeee.cs",
               "RelativeDocumentMoniker": "OOP01G02\\Employeee.cs",
@@ -567,7 +581,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 30,
               "Title": "Coin.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Coin.cs",
               "RelativeDocumentMoniker": "OOP01G02\\Coin.cs",
@@ -580,7 +594,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 28,
               "Title": "Child2.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\OOP01G02\\Child2.cs",
               "RelativeDocumentMoniker": "OOP01G02\\Child2.cs",
@@ -593,7 +607,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 34,
               "Title": "Parent.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\ClassLibrary1\\Parent.cs",
               "RelativeDocumentMoniker": "ClassLibrary1\\Parent.cs",
@@ -606,7 +620,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 33,
               "Title": "Child.cs",
               "DocumentMoniker": "D:\\DotNet\\ConsoleAppG02_sol\\ClassLibrary1\\Child.cs",
               "RelativeDocumentMoniker": "ClassLibrary1\\Child.cs",

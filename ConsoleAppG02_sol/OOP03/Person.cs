@@ -4,7 +4,7 @@ using System.Text;
 
 namespace OOP03
 {
-    internal class Person
+    internal class Person:ICloneable
     {
         public Person(int id, string name, Address address)
         {
@@ -23,14 +23,17 @@ namespace OOP03
         {
             return $"ID:  {Id} ,Name : {Name} ,Address : {Address.ToString()}";
         }
-        public Person ShallowCopy()
-        {
-            return new Person(Id, Name, Address);
-        }
+      
         public Person DeepCopy()
         {
             return new Person(Id, Name, new Address(Address.Country, Address.City));
         }
 
+
+        //Shallow copy OR Deep Copy
+        public object Clone()
+        {
+            return (Person)MemberwiseClone();
+        }
     }
 }
