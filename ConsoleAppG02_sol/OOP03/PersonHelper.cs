@@ -7,7 +7,7 @@ namespace OOP03
 {
     internal static class PersonHelper
     {
-        public static Person DeepCopy(Person other)
+     /*   public static Person DeepCopy(Person other)
         {
 
             JsonSerializerOptions options = new JsonSerializerOptions()
@@ -15,8 +15,8 @@ namespace OOP03
                 IncludeFields = true,
             };
            string json=  JsonSerializer.Serialize(other, options);
-            
+            return new Person();
 
-        }
+        }*/
     }
 }

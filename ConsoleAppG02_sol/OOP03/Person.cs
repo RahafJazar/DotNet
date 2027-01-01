@@ -4,7 +4,7 @@ using System.Text;
 
 namespace OOP03
 {
-    internal class Person:ICloneable
+    internal class Person:ICloneable,IComparable<Person>
     {
         public Person(int id, string name, Address address)
         {
@@ -34,6 +34,15 @@ namespace OOP03
         public object Clone()
         {
             return (Person)MemberwiseClone();
+        }
+
+         //p1.ComapareTo(p2)
+         //+ve -> caller is bigger
+         //-ve ->  caller is smaller
+         //0 -> there's equal
+        public int CompareTo(Person? other)
+        {
+            return Id == other.Id ? 0 : Id > other.Id ? 1 : -1;
         }
     }
 }
